@@ -27,6 +27,12 @@ auto main() -> int {
 
     tester.prepare();
 
+    // Uncomment required option. Default is Random.
+
+    // tester.set_generator_type(sort_test::GeneratorType::Random);
+    // tester.set_generator_type(sort_test::GeneratorType::ReverseSorted);
+    // tester.set_generator_type(sort_test::GeneratorType::NearlySorted);
+
     auto q_res = tester.bench([](auto&& b, auto&& e) -> auto { return sort::ternary_string_quicksort(b, e); });
     auto m_res = tester.bench([](auto&& b, auto&& e) -> auto { return sort::string_merge_sort(b, e); });
     auto r_res = tester.bench([](auto&& b, auto&& e) -> auto { return sort::string_radix_sort(b, e); });
