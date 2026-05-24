@@ -1,0 +1,71 @@
+# CMake build artifacts
+/build/
+/bin/
+/lib/
+/install/
+*.cmake.in
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+compile_commands.json
+
+# IDE specific files
+.vscode/        # Visual Studio Code
+.idea/          # CLion
+*.suo           # Visual Studio
+*.user          # Visual Studio
+*.aps           # Visual Studio
+*.vcproj.*.user # Visual Studio
+*.vcxproj.user  # Visual Studio
+*.sln.docstates # Visual Studio
+*.opendb        # Visual Studio
+*.sdf           # Visual Studio
+*.ipch          # Visual Studio
+*.ncb           # Visual Studio
+*.opensdf       # Visual Studio
+*.rc.user       # Visual Studio
+*.tlog          # Visual Studio
+*.vs/           # Visual Studio 2017+
+*.code-workspace # VS Code workspace files
+
+# Operating system generated files
+.DS_Store       # macOS
+.Trashes        # macOS
+ehthumbs.db     # Windows
+Thumbs.db       # Windows
+Desktop.ini     # Windows
+
+# Dependency management tools (e.g., Conan, vcpkg)
+conanbuildinfo.*
+conan_imports.txt
+conanfile.lock
+vcpkg_installed/
+
+# Other temporary or generated files
+*.o
+*.obj
+*.lo
+*.la
+*.so
+*.a
+*.dll
+*.exe
+*.out
+*.gch
+*.pch
+*.swp
+*~
+*.log
+*.bak
+*.tmp
+*.swo
+*.orig
+
+# User-specific CMake presets (if used)
+CMakeUserPresets.json
+
+# User-specific files
+.local
+.cache
